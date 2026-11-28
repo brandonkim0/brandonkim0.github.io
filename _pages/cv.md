@@ -1,7 +1,6 @@
 ---
-layout: redirect
+layout: default
 permalink: /resume/
-redirect_to: /assets/pdf/Brandon_Kim_Resume.pdf
 title: resume
 nav: true
 nav_order: 5
@@ -11,3 +10,14 @@ description:
 toc:
   sidebar: left
 ---
+
+<script>
+  window.location.replace("{{ '/assets/pdf/Brandon_Kim_Resume.pdf' | relative_url }}");
+</script>
+
+<p>
+  If the PDF does not open automatically,
+  <a href="{{ '/assets/pdf/Brandon_Kim_Resume.pdf' | relative_url }}">
+    click here to view my resume.
+  </a>
+</p>
