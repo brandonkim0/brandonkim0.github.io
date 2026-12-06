@@ -2,9 +2,9 @@
 layout: about
 title: about
 permalink: /
-subtitle: Data Analyst >
-  Bachelor's of Science
-  University of Toronto
+subtitle: >
+  Data Analyst<br>
+  B.Sc. Quantitative Biology, University of Toronto<br>
   kimbrandon09@gmail.com
 
 profile:
@@ -12,7 +12,7 @@ profile:
   image: prof_pic_real.jpg
   image_circular: false # crops the image to make it circular
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
+selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 
 announcements:
