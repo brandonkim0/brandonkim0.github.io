@@ -1,8 +1,8 @@
 ---
 layout: page
-title: project 1
-description: with background image
-img: assets/img/12.jpg
+title: patient privacy
+description: ICU Patient Data De-identification & Privacy Preservation
+img: assets/img/5965148.png
 importance: 1
 category: data
 related_publications: true
