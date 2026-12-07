@@ -1,10 +1,10 @@
 ---
 layout: page
-title: project 2
-description: a project with a background image and giscus comments
+title: drug research
+description: Researching Regeneron's HoFH product: Evkeeza
 img: assets/img/3.jpg
-importance: 2
-category: work
+importance: 1
+category: research
 giscus_comments: true
 ---
 
