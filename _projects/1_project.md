@@ -8,38 +8,27 @@ category: data
 related_publications: true
 ---
 
-## Project Overview
+# Project Overview
 
 Large healthcare datasets often contain very valuable, yet vulnerable clinical information that can support medical research, patient outcomes, and advance healthcare analytics. The more utility, the more sensitive. Patient information must be protected against unauthorized disclosure and re-identification, even for good-faith reasons. I aimed to protect not only the data, but the people. 
 
 During my experience at SickKids Research Institute, I worked with [MIMIC-IV](https://physionet.org/content/mimiciv/3.1/), a large relational database containing intensive care unit (ICU) patient records. I led a project that focused solely on protecting the privacy of patients through privacy-conscious data prep and processing pipelines. The primary goals were to improve data quality, implement several methods of de-identification, and measure potential re-identification risk afterwards, all while preserving the analytical utility of the data for research and patient outcome improvement. 
 
-## De-identification & Identifiers
-
+# Data Description
 
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/1.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/3.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/5.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/mimic mindmap.png" title="overview" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">
-    Caption photos easily. On the left, a road goes through a tunnel. Middle, leaves artistically fall in a hipster photoshoot. Right, in another hipster photoshoot, a lumberjack grasps a handful of pine needles.
+    MIMIC-IV structural overview
 </div>
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/5.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    This image can also have a caption. It's like magic.
-</div>
+
+
+# De-identification & Identifiers
+
 
 You can also put regular text between your rows of images, even citations {% cite einstein1950meaning %}.
 Say you wanted to write a bit about your project before you posted the rest of the images.
