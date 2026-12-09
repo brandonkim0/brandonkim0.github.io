@@ -1,6 +1,6 @@
 ---
 layout: page
-title: patient privacy
+title: Patient Privacy
 description: ICU Patient Data De-identification & Privacy Preservation
 img: assets/img/5965148.png
 importance: 1
@@ -8,18 +8,15 @@ category: data
 related_publications: true
 ---
 
-Every project has a beautiful feature showcase page.
-It's easy to include images in a flexible 3-column grid format.
-Make your photos 1/3, 2/3, or full width.
+## Project Overview
 
-To give your project a background in the portfolio page, just add the img tag to the front matter like so:
+Large healthcare datasets often contain very valuable, yet vulnerable clinical information that can support medical research, patient outcomes, and advance healthcare analytics. The more utility, the more sensitive. Patient information must be protected against unauthorized disclosure and re-identification, even for good-faith reasons. I aimed to protect not only the data, but the people. 
 
-    ---
-    layout: page
-    title: project
-    description: a project with a background image
-    img: /assets/img/12.jpg
-    ---
+During my experience at SickKids Research Institute, I worked with [MIMIC-IV](https://physionet.org/content/mimiciv/3.1/), a large relational database containing intensive care unit (ICU) patient records. I led a project that focused solely on protecting the privacy of patients through privacy-conscious data prep and processing pipelines. The primary goals were to improve data quality, implement several methods of de-identification, and measure potential re-identification risk afterwards, all while preserving the analytical utility of the data for research and patient outcome improvement. 
+
+## De-identification & Identifiers
+
+
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
