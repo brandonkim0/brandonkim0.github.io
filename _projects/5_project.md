@@ -49,3 +49,4 @@ After analyzing, we identified a very strong positive relationship between tempe
     Monthly Trip Duration Trend
 </div>
 
+You can view the full report [here]({{ '/assets/pdf/Bikeshare Analysis Report final.pdf' | relative_url }}) and raw analysis [here]({{ '/assets/jupyter/Bikeshare_group_6.ipynb' | relative_url }}).
