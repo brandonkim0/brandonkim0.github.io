@@ -2,7 +2,7 @@
 layout: page
 title: drug research
 description: Researching Regeneron's HoFH product: Evkeeza
-img: assets/img/3.jpg
+img: assets/img/evkeeza.png
 importance: 1
 category: research
 giscus_comments: true
