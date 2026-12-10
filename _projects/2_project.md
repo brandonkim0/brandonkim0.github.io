@@ -48,6 +48,3 @@ I completed an exploratory re-identification risk assessment by evaluating patie
 <div class="caption">
     De-identification and Re-identification Methodology
 </div>
-
-
-{% endraw %}
