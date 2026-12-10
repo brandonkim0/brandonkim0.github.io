@@ -5,7 +5,7 @@ description: ICU Patient Data De-identification & Privacy Preservation
 img: assets/img/5965148.png
 importance: 1
 category: data
-related_publications: true
+related_publications: false
 ---
 
 # Project Overview
