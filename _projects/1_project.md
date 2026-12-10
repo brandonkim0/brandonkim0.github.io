@@ -20,7 +20,10 @@ MIMIC-IV contains all ICU-relevant data, and with that comes direct and indirect
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/mimic_mind2.png" title="overview" class="img-fluid rounded z-depth-1" %}
+        <a href="{{ '/assets/img/mimic_mind2.png' | relative_url }}"
+           data-glightbox="title: MIMIC-IV structural overview">
+            {% include figure.liquid loading="eager" path="assets/img/mimic_mind2.png" title="overview" class="img-fluid rounded z-depth-1" %}
+        </a>
     </div>
 </div>
 <div class="caption">
