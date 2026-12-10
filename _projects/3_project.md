@@ -27,4 +27,4 @@ I processed CT scan data using VGStudio and 3D Slicer, exported landmarks into C
 
 The analysis revealed distinct morphological clustering and showed that, due to genetic and environmental factors, the 2 species did undergo various structural changes throughout generations, but these did not lead to any significant functional changes.
 
-You can view the full project and analysis [here](eeb498_final.pdf).
+You can view the full project and analysis [here]({{ '/assets/pdf/eeb498_final.pdf' | relative_url }}).
