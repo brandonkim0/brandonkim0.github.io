@@ -3,48 +3,36 @@ layout: page
 title: Drug Research
 description: Researching Regeneron's HoFH product, Evkeeza
 img: assets/img/evkeeza.png
-importance: 2
-category: data
+importance: 1
+category: research
 related_publications: false
 ---
 
 # Project Overview
 
-Large healthcare datasets often contain very valuable, yet vulnerable clinical information that can support medical research, patient outcomes, and advance healthcare analytics. The more utility, the more sensitive. Patient information must be protected against unauthorized disclosure and re-identification, even for good-faith reasons. I aimed to protect not only the data, but the people. 
+This collaborative biomedical research project examined Regeneron Pharmaceuticals' development of [Evkeeza](https://www.evkeeza.com/s/), an innovative treatment for [Homozygous Familial Hypercholesterolemia (HoFH)](https://www.heart.org/en/health-topics/cholesterol/genetic-conditions/homozygous-fh), an ultra-rare inherited disorder characterized by extremely elevated LDL cholesterol and an increased risk of premature cardiovascular disease.
 
-During my experience at SickKids Research Institute, I worked with [MIMIC-IV](https://physionet.org/content/mimiciv/3.1/), a large relational database containing intensive care unit (ICU) patient records. I led a project that focused solely on protecting the privacy of patients through privacy-conscious data prep and processing pipelines. The primary goals were to improve data quality, implement several methods of de-identification, and measure potential re-identification risk afterwards, all while preserving the analytical utility of the data for research and patient outcome improvement. 
+The project explored the scientific foundations of the treatment, its clinical effectiveness, and its broader implications for pharmaceutical innovation. We also investigated Regeneron's drug development strategy, competitive position, and commercial outlook within the biotech industry. I am very interested in the cardiovascular disease space, especially rare cases. Adjacent to my [patient privacy project](https://brandonkim0.github.io/projects/1_project/), patients are more easily identified if there are fewer patients, so the data and treatments along with it become very sensitive and important for research purposes.
 
-# Data Description
+# Drug Development
 
-MIMIC-IV contains all ICU-relevant data, and with that comes direct and indirect methods to identify a patient. The dataset includes data masking for the patients, but allows for combinations of data points pointing to certain individuals due to the lack of de-identification, especially in rare disease cases. The dataset is a relational database that includes all of the below subsets to be used by researchers and physicians to help improve patient outcomes.
-
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/mimic_mind2.png" title="overview" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    MIMIC-IV structural overview
-</div>
-
-# De-identification Methodology
-
-The main goal was to keep the utility of the data while protecting it at the same time. First, I identified the direct and indirect identifiers, transforming or removing them as necessary using hashing techniques/other pseudonymization methods. Dates were transformed by shifting and adding perturbation using upper and lower limits. I used generalization for qualitative quasi-identifiers to reduce re-identification risk.
-
-This approach balanced privacy with utility, and it allowed for efficient de-identification and was validated/backtested on synthetic patient data. 
-
-Throughout this project, I adhered to the [Health Insurance Portability and Accountability Act (HIPAA)](https://www.cdc.gov/phlp/php/resources/health-insurance-portability-and-accountability-act-of-1996-hipaa.html) and the [Personal Health Information Protection Act (PHIPA)](https://www.ontario.ca/laws/statute/04p03) as much as possible by de-identifying the identifiers these acts deem as vulnerable.
-
-# Re-identification Risk
-
-I completed an exploratory re-identification risk assessment by evaluating patient record uniqueness and the potential for specific singling out within the dataset before/after de-identification/masking. I gave particular attention to the quasi-identifiers that may result in identification when used in combination. I analyzed the uniqueness based on the identifiers that were deemed the most identifiable by physicians on my team and tried to find the high-risk re-identification identifiers and reevaluate my de-identification methods for them. This general assessment also weighed the trade-off between overly de-identifying the data and utility.
-
+We researched the genetic causes of HoFH and why traditional cholesterol-lowering treatments, such as statins and PCSK9 inhibitors, can be less effective for affected patients. Our research focused on how evinacumab works by blocking ANGPTL3, a protein involved in regulating cholesterol and fat metabolism. Unlike many existing treatments, evinacumab can lower LDL cholesterol without relying on normal LDL receptor function, making it particularly useful for patients with HoFH.
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/mind-map3.png" title="overview" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/evkeeza_action.png" title="overview" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">
-    De-identification and Re-identification Methodology
+    Evkeeza Mechanism of Action
 </div>
+
+# Clinical Trials
+
+We reviewed Evkeeza's clinical development, primarily focusing on the Phase 3 trials. The study showed a significant reduction in LDL cholesterol compared to the placebo group. We also examined the drug's safety, dosage, and tolerability to better understand the actual usability and practicality of the drug in the public market.
+
+# Future Outlook
+
+Beyond just the market research, we looked at Regeneron's business model, product pipeline, and competitors to assess market entry. This gave us a broader idea of how Evkeeza would succeed in the public eye as well as medically speaking. Editing this a few years later, Evkeeza has successfully entered the market and has led in the HoFH treatment market!
+
+You can view the full project and analysis [here](https://padlet.com/meaghanjct/pioneering-progress-regeneron-s-revolutionary-evkeeza-emerge-ig2jjrsc23gdnebn).
