@@ -5,7 +5,7 @@ description: Researching Regeneron's HoFH product: Evkeeza
 img: assets/img/evkeeza.png
 importance: 1
 category: research
-giscus_comments: true
+related_publications: false
 ---
 
 Every project has a beautiful feature showcase page.
